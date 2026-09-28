@@ -4,8 +4,8 @@ Mehrschritt-Zeitplaner im Browser: beliebig viele Schritte mit Dauer und Typ (ak
 Vorwärtsrechnung („Start um …, wann bin ich fertig?") und Rückwärtsrechnung („Fertig um …,
 wann muss ich anfangen?"). Zeigt jeden Zwischenschritt im Zeitplan an.
 
-Basis-Vorlagen oben: Waschmaschine (Startzeitvorwahl in ganzen Stunden), Sauerteigbrot,
-Toast, Pancakes — Zeiten anpassbar und als eigene Vorlage speicherbar. Optional prüfbare
+Basis-Vorlagen oben: Waschmaschine (Startzeitvorwahl in ganzen Stunden), Roggen-Sauerteig,
+Toast, Pancakes — Zeiten und Notizen anpassbar und als eigene Vorlage speicherbar. Optional prüfbare
 aktive Stunden mit Verschiebe-Vorschlägen.
 
 Reines HTML/CSS/JS, keine Abhängigkeiten, läuft komplett im Browser. Einstellungen und
